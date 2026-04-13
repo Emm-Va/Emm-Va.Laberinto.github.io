@@ -1,0 +1,102 @@
+*{
+    padding:0;
+    margin:0;
+}
+
+p{
+    font-family:"raleway";
+    margin-bottom: 12px;
+}
+
+
+/* estilos para el encabezo */
+header{
+    background-color:rgb(231, 0, 37);
+    color:white;
+    padding: 40px 40px;
+}
+
+header p{
+    font-size:1rem;
+    font-weight: bold;
+}
+
+h1{
+    font-family:"Lobster";
+    font-size:80px;
+    margin-bottom: 12px;
+}
+
+
+/* estilos para el contenido principal */
+
+.imagen{
+    margin:20px;
+    display: block;
+    margin: 0 auto;
+}
+
+main{
+    padding: 0px 0px; /* 1er argumento sup/inf 2do argumento izq/der */
+    margin:0px;
+}
+
+.seccion-gris{
+    max-width: 1900px;
+    background-color: rgb(229, 229, 224);
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 50px;
+    padding-bottom: 100px;
+}
+
+.seccion-fotos{
+    background-color: black;
+    color:white;
+    padding-top:50px;
+    padding-bottom: 100px;
+    padding-left: 200px;
+    padding-right:200px;
+}
+
+.seccion-arquitectura{
+    padding:50px;
+    margin:40px;
+}
+
+.seccion-arquitectura-img{
+    margin:1px;
+}
+
+.seccion-final{
+    background-color: rgb(229, 229, 224);
+    padding:40px;
+    margin:0px 200px;
+    margin-bottom:50px;
+}
+
+h2{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    margin-top: 40px;
+}
+
+a{
+    color:rgb(231, 0, 37);
+    font-family: raleway;
+}
+
+/* estilos para el pie */
+footer{
+    background-color: #1a1a1a;
+    color: #666;
+    text-align: center;
+    padding: 30px 40px;
+    font-size: 0.8rem;
+}
+
+h6{
+    color:white;
+    font-family: arial;
+}
